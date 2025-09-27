@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">FirstComposeProject</string>
+    <string name="name">Иван</string>
+    <string name="patronimic">Сергеевич</string>
+    <string name="surname">Петров</string>
+    <string name="phone">+7 999 123-45-67</string>
+    <string name="address">Москва, Красная площадь, 1</string>
+    <string name="email">ivan.petrov@example.com</string>
+    <string name="selected_contact">Избранный контакт</string>
+    <string name="circle">Круг</string>
+    <string name="contact_photo">Фото контакта</string>
+    <string name="address_word">Адрес</string>
+    <string name="phone_word">Телефон</string>
+    <string name="email_word">E-mail</string>
+
+
 </resources>
